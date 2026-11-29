@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "events": [
   {
    "title": "Condominium Management 101: Directors Education",
@@ -125,9 +125,9 @@
    "format": "In person",
    "cost": "Free",
    "category": "Meetup",
-   "summary": "Monthly investor meetup with a presentation followed by networking; outside agents and mortgage brokers need the organizer's pre-approval.",
+   "summary": "Monthly investor meetup on the best renovation returns for rental properties, with a presentation followed by networking; outside agents and mortgage brokers need the organizer's pre-approval.",
    "url": "https://www.eventbrite.ca/e/calgary-real-estate-investor-hub-meetup-tickets-1981503063002",
-   "verified": "Eventbrite listing and API for this date (Wed Dec 9, 6:30 to 9:30 pm, free, on sale), checked Nov 20 2026; topic not yet posted"
+   "verified": "Eventbrite listing (Wed Dec 9, 6:30 to 9:30 pm, free, on sale, topic Best Renovation ROI), checked Nov 29 2026"
   },
   {
    "title": "ULI Alberta + DIALOG Calgary Holiday Mixer",
@@ -143,7 +143,7 @@
    "category": "Networking",
    "summary": "Year-end networking evening for people in Calgary development, commercial real estate and land use, open to non-members.",
    "url": "https://alberta.uli.org/events/detail/77747A21-F1E7-44B3-A3FE-94D80E84D3C6/",
-   "verified": "alberta.uli.org event page (Thu Dec 10, 4:30 to 8 pm, pricing), checked Nov 23 2026"
+   "verified": "alberta.uli.org event page (Thu Dec 10, 4:30 to 8 pm, pricing), rechecked Nov 29 2026"
   },
   {
    "title": "Real Estate and Business Networking Calgary",
@@ -239,7 +239,7 @@
    "category": "Conference",
    "summary": "CREB's annual Calgary housing market forecast with a tradeshow and networking, open to the public; online tickets cover the forecast presentation and Q&A only, and there are no tickets at the door.",
    "url": "https://www.crebforecast.com/",
-   "verified": "crebforecast.com (non-members $209 in person, $89 online; members $169 early bird to Nov 30, then $189)"
+   "verified": "crebforecast.com, checked Nov 29 2026 (members $169 early bird to Nov 30, then $189; non-members $209 in person; online $59 members, $89 non-members)"
   },
   {
    "title": "CRRA Seminar & Luncheon: Preventive Maintenance and Calgary Property Tax",
@@ -253,7 +253,7 @@
    "format": "In person",
    "cost": "Seminar $50 members, $100 non-members; luncheon $75 members, $125 non-members",
    "category": "Seminar",
-   "summary": "Morning seminar for landlords and property managers on preventing equipment breakdowns, followed by a luncheon talk on Calgary property taxes for the year ahead.",
+   "summary": "Morning seminar for landlords and property managers on preventing equipment breakdowns with David Clarke of Reggin Technical, followed by a luncheon talk on Calgary property taxes with Josh Weber of Ryan.",
    "url": "https://crra.ca/event/seminar-luncheon/",
    "verified": "crra.ca events list (Jan 21, 2027, 9 am to 1 pm), event page (venue, speakers) and ticket page (prices, luncheon 11:30 am to 1 pm), checked Nov 27 2026"
   },
@@ -319,7 +319,7 @@
    "category": "Conference",
    "summary": "Breakfast presentation of the PwC and ULI Emerging Trends in Real Estate 2027 report, covering the outlook for housing, multifamily and commercial property in Calgary and across Canada.",
    "url": "https://alberta.uli.org/events/detail/76D77B4F-28B2-4DA4-935D-55D1F4B9E10B/",
-   "verified": "alberta.uli.org event page (Wed Feb 3, 2027, 7:30 to 10:30 am, pricing and speakers), checked Nov 23 2026"
+   "verified": "alberta.uli.org event page (Wed Feb 3, 2027, 7:30 to 10:30 am, pricing and speakers), rechecked Nov 29 2026"
   },
   {
    "title": "Calgary Real Estate Meetup",
