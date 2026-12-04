@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "events": [
-  {
-   "title": "CRRA Annual Christmas Social",
-   "organizer": "Calgary Residential Rental Association (CRRA)",
-   "date": "2026-12-03",
-   "start": "17:00",
-   "end": "20:00",
-   "venue": "Windsor Ballroom, Carriage House Hotel & Conference Centre",
-   "address": "",
-   "city": "Calgary",
-   "format": "In person",
-   "cost": "$75 members, $125 non-members",
-   "category": "Networking",
-   "summary": "Year-end networking evening for landlords, property managers and rental industry suppliers with drinks and appetizers.",
-   "url": "https://crra.ca/event/crra-christmas-social/",
-   "verified": "crra.ca events list (Dec 3, 5 to 8 pm), event page (venue) and registration page (prices)"
-  },
   {
    "title": "First Time Home Buyer Information Session",
    "organizer": "Deonte Doslov-Doctor (local agent and mortgage broker)",
@@ -59,11 +43,11 @@
    "address": "3953 University Avenue NW #220, Calgary, AB T3B 6K3",
    "city": "Calgary",
    "format": "In person",
-   "cost": "Free",
+   "cost": "Free (registration closed)",
    "category": "Meetup",
    "summary": "Evening of talks and networking for investors at all levels, with speakers on mortgages, property management and investment strategies.",
    "url": "https://www.eventbrite.ca/e/calgary-real-estate-meetup-tickets-2001903399959",
-   "verified": "Eventbrite listing and API for this date (Tue Dec 8, 5 to 7 pm, free, on sale), checked Nov 20 2026"
+   "verified": "Eventbrite event page (Tue Dec 8, 5 to 7 pm, still scheduled; free tickets sold out and sales ended), checked Dec 4 2026"
   },
   {
    "title": "State of the City",
@@ -114,6 +98,22 @@
    "verified": "alberta.uli.org event page (Thu Dec 10, 4:30 to 8 pm, pricing), rechecked Nov 29 2026"
   },
   {
+   "title": "Calgary Real Estate, Interior Designer, Construction & Renovation Networking Event",
+   "organizer": "Stellar Socials",
+   "date": "2026-12-29",
+   "start": "19:00",
+   "end": "22:00",
+   "venue": "Greta Bar",
+   "address": "213 10 Avenue SW, Calgary, AB T2R 0A4",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "$21.53 to $108.11",
+   "category": "Networking",
+   "summary": "Evening networking night for people working in real estate, renovation, interior design and construction, with a business casual dress code.",
+   "url": "https://www.eventbrite.ca/e/calgary-real-estate-interior-designer-construction-renovation-ne-tickets-2005925216320",
+   "verified": "Eventbrite event page (Tue Dec 29, 2026, 7 to 10 pm, $21.53 to $108.11, on sale), checked Dec 4 2026"
+  },
+  {
    "title": "Real Estate and Business Networking Calgary",
    "organizer": "Strive Networking",
    "date": "2027-01-06",
@@ -123,11 +123,11 @@
    "address": "220 8 Avenue SW, Calgary, AB T2P 1B5",
    "city": "Calgary",
    "format": "In person",
-   "cost": "From $17.62",
+   "cost": "Free to $22.59",
    "category": "Networking",
    "summary": "Evening networking event with a real estate focus that also draws brokers, lenders, contractors and professionals from other industries.",
    "url": "https://www.eventbrite.com/e/real-estate-and-business-networking-elevating-your-potential-calgary-tickets-2002957414545",
-   "verified": "Eventbrite listing and API (Wed Jan 6, 2027, 6 to 8 pm, from $17.62), checked Nov 20 2026"
+   "verified": "Eventbrite event page (Wed Jan 6, 2027, 6 to 8 pm, tickets free to $22.59, on sale), checked Dec 4 2026"
   },
   {
    "title": "Ano Novo, Casa Nova: Como Comprar a Tua Casa Própria no Canadá",
@@ -207,7 +207,7 @@
    "category": "Conference",
    "summary": "CREB's annual Calgary housing market forecast with a tradeshow and networking, open to the public; online tickets cover the forecast presentation and Q&A only, and there are no tickets at the door.",
    "url": "https://www.crebforecast.com/",
-   "verified": "crebforecast.com, checked Nov 29 2026 (members $169 early bird to Nov 30, then $189; non-members $209 in person; online $59 members, $89 non-members)"
+   "verified": "crebforecast.com, checked Dec 4 2026 (members $189, non-members $209 in person; online $59 members, $89 non-members)"
   },
   {
    "title": "CRRA Seminar & Luncheon: Preventive Maintenance and Calgary Property Tax",
