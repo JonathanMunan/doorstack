@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "events": [
   {
    "title": "First Time Home Buyer Information Session",
@@ -176,6 +176,22 @@
    "summary": "Monthly investor meetup with a presentation followed by networking; outside agents and mortgage brokers need the organizer's pre-approval.",
    "url": "https://www.eventbrite.ca/e/calgary-real-estate-investor-hub-meetup-tickets-1981503064005",
    "verified": "Eventbrite series listing and event page for this date (Wed Jan 13, 2027, 6:30 to 9:30 pm, free, on sale), checked Nov 24 2026; topic not yet posted"
+  },
+  {
+   "title": "An Economic Update with National Bank",
+   "organizer": "Calgary Chamber",
+   "date": "2027-01-14",
+   "start": "11:30",
+   "end": "13:30",
+   "venue": "Hyatt Regency Calgary",
+   "address": "700 Centre St S, Calgary",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "See listing",
+   "category": "Conference",
+   "summary": "Lunch with National Bank CEO Laurent Ferreira and chief economist Stéfane Marion on the 2027 economic outlook, including growth, interest rates, inflation and Alberta investment.",
+   "url": "https://calgarychamber.com/event/economic-update-national-bank/",
+   "verified": "calgarychamber.com event page"
   },
   {
    "title": "Calgary Renovation Show",
