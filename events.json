@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "events": [
-  {
-   "title": "First Time Home Buyer Information Session",
-   "organizer": "Deonte Doslov-Doctor (local agent and mortgage broker)",
-   "date": "2026-12-05",
-   "start": "14:30",
-   "end": "15:30",
-   "venue": "Fenyk Coffee & Social",
-   "address": "10 Canada Olympic Common SW, Calgary, AB T3H 6K4",
-   "city": "Calgary",
-   "format": "In person",
-   "cost": "Free",
-   "category": "Seminar",
-   "summary": "One-hour talk on mortgages, down payments, affordability and the buying process, with a complimentary drink.",
-   "url": "https://www.eventbrite.com/e/first-time-home-buyer-information-session-tickets-2004901622724",
-   "verified": "Eventbrite listing and API (Sat Dec 5, 2026, 2:30 to 3:30 pm, free)"
-  },
   {
    "title": "The Airbnb Reset: What It Will Take to Win in 2027",
    "organizer": "Wealthy Walls",
@@ -272,6 +256,22 @@
    "summary": "Condo education luncheon on water damage and restoration; venue and pricing not yet posted.",
    "url": "https://www.ccisouthalberta.com/events/2027/01/28/from-flood-to-restoration",
    "verified": "ccisouthalberta.com event page (details marked coming soon)"
+  },
+  {
+   "title": "First Time Home Buyer Seminar",
+   "organizer": "Dalton Reum (RE/MAX Key)",
+   "date": "2027-01-28",
+   "start": "18:30",
+   "end": "20:00",
+   "venue": "Bridgeland Community Association",
+   "address": "917 Centre Avenue NE, Calgary, AB T2E 0C6",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Seminar",
+   "summary": "Free evening seminar on down payments, pre-approval, closing costs, reading listings and buying a condo, with a mortgage broker and a lawyer on site for questions.",
+   "url": "https://www.eventbrite.ca/e/first-time-home-buyer-seminar-tickets-2005426547789",
+   "verified": "Eventbrite event page (Thu Jan 28, 2027, 6:30 to 8 pm, free, on sale), checked Dec 6 2026"
   },
   {
    "title": "Calgary Law, Real Estate & Construction Networking Event",
