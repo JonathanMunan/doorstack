@@ -155,11 +155,11 @@
    "address": "700 Centre St S, Calgary",
    "city": "Calgary",
    "format": "In person",
-   "cost": "See listing",
+   "cost": "$99 members, $199 non-members",
    "category": "Conference",
    "summary": "Lunch with National Bank CEO Laurent Ferreira and chief economist Stéfane Marion on the 2027 economic outlook, including growth, interest rates, inflation and Alberta investment.",
    "url": "https://calgarychamber.com/event/economic-update-national-bank/",
-   "verified": "calgarychamber.com event page"
+   "verified": "calgarychamber.com event page (Thu Jan 14, 2027, 11:30 am to 1:30 pm, pricing, registration open), checked Dec 8 2026"
   },
   {
    "title": "Calgary Renovation Show",
@@ -208,6 +208,22 @@
    "summary": "Morning seminar for landlords and property managers on preventing equipment breakdowns with David Clarke of Reggin Technical, followed by a luncheon talk on Calgary property taxes with Josh Weber of Ryan.",
    "url": "https://crra.ca/event/seminar-luncheon/",
    "verified": "crra.ca events list (Jan 21, 2027, 9 am to 1 pm), event page (venue, speakers) and ticket page (prices, luncheon 11:30 am to 1 pm), checked Nov 27 2026"
+  },
+  {
+   "title": "From Data to Decisions: Unlocking Building Intelligence",
+   "organizer": "BOMA Calgary",
+   "date": "2027-01-26",
+   "start": "09:30",
+   "end": "12:00",
+   "venue": "Cirrus at Fifth Avenue Place, Aurora A & B",
+   "address": "420 2 Street SW, 34th Floor, Calgary, AB",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "See listing",
+   "category": "Workshop",
+   "summary": "Morning of talks for commercial building owners and managers on using building data, automation systems and AI to cut operating costs.",
+   "url": "https://www.boma.ca/events/from-data-to-decisions-unlocking-building-intelligence",
+   "verified": "boma.ca events list and event page (Tue Jan 26, 2027, 9:30 am to noon, venue; price not shown), checked Dec 8 2026"
   },
   {
    "title": "Property Deal Network Calgary",
@@ -336,6 +352,22 @@
    "summary": "Condo education luncheon on the legal options for dealing with ongoing neighbour disputes; venue and pricing not yet posted.",
    "url": "https://www.ccisouthalberta.com/events/2027/02/25/when-neighbours-wont-stop-the-legal-toolkit",
    "verified": "ccisouthalberta.com event page (details marked coming soon)"
+  },
+  {
+   "title": "Calgary Home + Garden Show",
+   "organizer": "Marketplace Events",
+   "date": "2027-02-25",
+   "start": "12:00",
+   "end": "20:00",
+   "venue": "BMO Centre, Stampede Park",
+   "address": "1912 Flores Ladue Parade SE, Calgary",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "$16 adults ($14 online early bird), children 12 and under free",
+   "category": "Trade show",
+   "summary": "Four-day home, renovation and garden show running February 25 to 28 with contractors and product suppliers, useful for landlords and flippers planning upgrades.",
+   "url": "https://www.calgaryhgs.com/show-info",
+   "verified": "calgaryhgs.com show info page (Feb 25 to 28, 2027; Thu and Fri noon to 8 pm, Sat 10 am to 8 pm, Sun 10 am to 6 pm; prices), checked Dec 8 2026"
   }
  ],
  "recurring": [
