@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "events": [
   {
    "title": "Calgary Real Estate, Interior Designer, Construction & Renovation Networking Event",
@@ -160,6 +160,22 @@
    "summary": "Morning of talks for commercial building owners and managers on using building data, automation systems and AI to cut operating costs.",
    "url": "https://www.boma.ca/events/from-data-to-decisions-unlocking-building-intelligence",
    "verified": "boma.ca events list and event page (Tue Jan 26, 2027, 9:30 am to noon, venue; price not shown), checked Dec 8 2026"
+  },
+  {
+   "title": "Ruta Financiera",
+   "organizer": "Meraki Path",
+   "date": "2027-01-26",
+   "start": "18:00",
+   "end": "20:00",
+   "venue": "CIR Realty Calgary South Office",
+   "address": "703 64 Avenue SE, Calgary, AB T2H 2C3",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "$17.40 to $28.07",
+   "category": "Seminar",
+   "summary": "Spanish-language evening seminar with Hasbleydi López and Catalina Marín on organizing personal finances and taking the first steps toward buying a home in Canada.",
+   "url": "https://www.eventbrite.com/e/ruta-financiera-tickets-2006540129542",
+   "verified": "Eventbrite event page and API (Tue Jan 26, 2027, 6 to 8 pm, $17.40 to $28.07, tickets on sale Dec 14 2026), checked Dec 13 2026"
   },
   {
    "title": "Property Deal Network Calgary",
