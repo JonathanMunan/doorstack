@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "events": [
+  {
+   "title": "Calgary First-Time Home Buyer Club",
+   "organizer": "Robert Lamb (eXp Realty)",
+   "date": "2026-12-23",
+   "start": "18:30",
+   "end": "20:00",
+   "venue": "cSPACE Marda Loop",
+   "address": "1721 29 Avenue SW, Calgary, AB T2T 6T7",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Workshop",
+   "summary": "Free evening group for first-time buyers to learn the Calgary market and the buying process with no pressure to buy.",
+   "url": "https://www.eventbrite.ca/e/calgary-first-time-home-buyer-club-tickets-2002840047497",
+   "verified": "Eventbrite event page and API (Wed Dec 23, 2026, 6:30 to 8 pm, free, not cancelled), checked Dec 16 2026"
+  },
   {
    "title": "Calgary Real Estate, Interior Designer, Construction & Renovation Networking Event",
    "organizer": "Stellar Socials",
@@ -258,6 +274,22 @@
    "verified": "alberta.uli.org event page (Wed Feb 3, 2027, 7:30 to 10:30 am, pricing and speakers), rechecked Nov 29 2026"
   },
   {
+   "title": "CRRA Residential Tenancies Act Course (Part 1 of 2)",
+   "organizer": "Calgary Residential Rental Association (CRRA)",
+   "date": "2027-02-05",
+   "start": "",
+   "end": "",
+   "venue": "Hotel Blackfoot",
+   "address": "5940 Blackfoot Trail SE, Calgary, AB T2H 2B5",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "$340 members, $680 non-members",
+   "category": "Workshop",
+   "summary": "Two-day course for landlords and property managers on Alberta's residential tenancy rules and best practices from move-in to ending a tenancy; part two runs February 19.",
+   "url": "https://crra.ca/event/rta-course/",
+   "verified": "crra.ca RTA course page (2027 in-person dates Feb 5 and 19 at Hotel Blackfoot, pricing; times not listed; may be cancelled under 10 participants), checked Dec 16 2026"
+  },
+  {
    "title": "Calgary Real Estate Meetup",
    "organizer": "The Canadian Real Estate Investor Podcast",
    "date": "2027-02-09",
@@ -320,6 +352,22 @@
    "summary": "Four-day home, renovation and garden show running February 25 to 28 with contractors and product suppliers, useful for landlords and flippers planning upgrades.",
    "url": "https://www.calgaryhgs.com/show-info",
    "verified": "calgaryhgs.com show info page (Feb 25 to 28, 2027; Thu and Fri noon to 8 pm, Sat 10 am to 8 pm, Sun 10 am to 6 pm; prices), checked Dec 8 2026"
+  },
+  {
+   "title": "CRRA Residential Tenancies Act Course (Part 1 of 2)",
+   "organizer": "Calgary Residential Rental Association (CRRA)",
+   "date": "2027-03-05",
+   "start": "",
+   "end": "",
+   "venue": "Hotel Blackfoot",
+   "address": "5940 Blackfoot Trail SE, Calgary, AB T2H 2B5",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "$340 members, $680 non-members",
+   "category": "Workshop",
+   "summary": "Two-day course for landlords and property managers on Alberta's residential tenancy rules and best practices from move-in to ending a tenancy; part two runs March 12.",
+   "url": "https://crra.ca/event/rta-course/",
+   "verified": "crra.ca RTA course page (2027 in-person dates Mar 5 and 12 at Hotel Blackfoot, pricing; times not listed; may be cancelled under 10 participants), checked Dec 16 2026"
   }
  ],
  "recurring": [
