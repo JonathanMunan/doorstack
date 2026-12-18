@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
   {
    "title": "Calgary Real Estate, Interior Designer, Construction & Renovation Networking Event",
@@ -82,7 +82,7 @@
    "verified": "Eventbrite event page and API (Wed Jan 13, 2027, 6:30 to 9:30 pm, The Parlour Room, free, on sale, topic posted), checked Dec 17 2026"
   },
   {
-   "title": "An Economic Update with National Bank",
+   "title": "An Economic Outlook with National Bank",
    "organizer": "Calgary Chamber",
    "date": "2027-01-14",
    "start": "11:30",
@@ -95,7 +95,7 @@
    "category": "Conference",
    "summary": "Lunch with National Bank CEO Laurent Ferreira and chief economist Stéfane Marion on the 2027 economic outlook, including growth, interest rates, inflation and Alberta investment.",
    "url": "https://calgarychamber.com/event/economic-update-national-bank/",
-   "verified": "calgarychamber.com event page (Thu Jan 14, 2027, 11:30 am to 1:30 pm, pricing, registration open), checked Dec 8 2026"
+   "verified": "calgarychamber.com events calendar and event page (Thu Jan 14, 2027, 11:30 am to 1:30 pm, registration open; title now says Outlook), checked Dec 18 2026"
   },
   {
    "title": "Calgary Renovation Show",
@@ -176,6 +176,22 @@
    "summary": "Spanish-language evening seminar with Hasbleydi López and Catalina Marín on organizing personal finances and taking the first steps toward buying a home in Canada.",
    "url": "https://www.eventbrite.com/e/ruta-financiera-tickets-2006540129542",
    "verified": "Eventbrite event page and API (Tue Jan 26, 2027, 6 to 8 pm, tickets $10 to $18, on sale), checked Dec 17 2026"
+  },
+  {
+   "title": "Your First Home Starts Here: Build Your First Home with Trico Homes",
+   "organizer": "Spire Mortgage Team",
+   "date": "2027-01-26",
+   "start": "18:00",
+   "end": "20:00",
+   "venue": "Trico Homes Head Office",
+   "address": "7711 Macleod Trail SW, Suite 100, Calgary, AB T2H 0M1",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Seminar",
+   "summary": "Evening seminar on buying a newly built first home, covering new versus resale costs, deposits, mortgage rate holds, first-time buyer programs and possible GST rebates, co-hosted by a home builder.",
+   "url": "https://www.eventbrite.ca/e/your-first-home-starts-here-build-your-first-home-with-trico-homes-tickets-2007147821164",
+   "verified": "Eventbrite event page (Tue Jan 26, 2027, 6 to 8 pm, free, on sale), checked Dec 18 2026"
   },
   {
    "title": "Property Deal Network Calgary",
@@ -306,6 +322,22 @@
    "verified": "Eventbrite event page and API (Wed Feb 10, 2027, 6:30 to 9:30 pm, 1210 20 Ave SE, free, on sale), checked Dec 17 2026; topic not yet posted"
   },
   {
+   "title": "Your First Home Starts Here: First-Time Homebuyer Series",
+   "organizer": "Spire Mortgage Team",
+   "date": "2027-02-23",
+   "start": "18:00",
+   "end": "20:00",
+   "venue": "Spire Mortgage Team Office",
+   "address": "807 85 Street SW, Calgary, AB T3H 1W7",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Seminar",
+   "summary": "Evening seminar for first-time buyers on affordability, down payments, the FHSA, pre-approvals, mortgage rates and the costs of buying, with time for questions.",
+   "url": "https://www.eventbrite.ca/e/your-first-home-starts-here-2027-first-time-homebuyer-series-tickets-2007147872317",
+   "verified": "Eventbrite event page (Tue Feb 23, 2027, 6 to 8 pm, free, on sale), checked Dec 18 2026"
+  },
+  {
    "title": "When Neighbours Won't Stop: The Legal Toolkit",
    "organizer": "CCI South Alberta Chapter",
    "date": "2027-02-25",
@@ -352,6 +384,22 @@
    "summary": "Two-day course for landlords and property managers on Alberta's residential tenancy rules and best practices from move-in to ending a tenancy; part two runs March 12.",
    "url": "https://crra.ca/event/rta-course/",
    "verified": "crra.ca RTA course page (2027 in-person dates Mar 5 and 12 at Hotel Blackfoot, pricing; times not listed; may be cancelled under 10 participants), checked Dec 16 2026"
+  },
+  {
+   "title": "Your First Home Starts Here: First-Time Homebuyer Series",
+   "organizer": "Spire Mortgage Team",
+   "date": "2027-03-09",
+   "start": "18:00",
+   "end": "20:00",
+   "venue": "Spire Mortgage Team Office",
+   "address": "807 85 Street SW, Calgary, AB T3H 1W7",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Seminar",
+   "summary": "Evening seminar for first-time buyers on affordability, down payments, the FHSA, pre-approvals, mortgage rates and the costs of buying, with time for questions.",
+   "url": "https://www.eventbrite.ca/e/your-first-home-starts-here-2027-first-time-homebuyer-series-tickets-2007147972617",
+   "verified": "Eventbrite event page for this date (Tue Mar 9, 2027, 6 to 8 pm, free), checked Dec 18 2026"
   }
  ],
  "recurring": [
