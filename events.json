@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "events": [
   {
    "title": "Calgary Real Estate, Interior Designer, Construction & Renovation Networking Event",
@@ -210,7 +210,7 @@
    "verified": "Meetup event page (Tue Jan 26, 2027, doors 7 pm Calgary time) and organizer's Skiddle listing (7 to 10 pm)"
   },
   {
-   "title": "From Flood to Restoration",
+   "title": "Navigating Board Governance: Compliance, Strategy, and Oversight",
    "organizer": "CCI South Alberta Chapter",
    "date": "2027-01-28",
    "start": "11:30",
@@ -221,9 +221,9 @@
    "format": "In person",
    "cost": "See listing",
    "category": "Workshop",
-   "summary": "Condo education luncheon on water damage and restoration; venue and pricing not yet posted.",
-   "url": "https://www.ccisouthalberta.com/events/2027/01/28/from-flood-to-restoration",
-   "verified": "ccisouthalberta.com event page (details marked coming soon)"
+   "summary": "Condo education luncheon on board governance, compliance and oversight, relevant to condo owners and board members; venue and pricing not yet posted.",
+   "url": "https://www.ccisouthalberta.com/events/2027/01/28/navigating-board-governance-compliance-strategy-and-oversight",
+   "verified": "ccisouthalberta.com upcoming events list and event page (Thu Jan 28, 2027, 11:30 am to 1 pm, details marked coming soon), checked Dec 19 2026"
   },
   {
    "title": "First Time Home Buyer Seminar",
@@ -400,6 +400,22 @@
    "summary": "Evening seminar for first-time buyers on affordability, down payments, the FHSA, pre-approvals, mortgage rates and the costs of buying, with time for questions.",
    "url": "https://www.eventbrite.ca/e/your-first-home-starts-here-2027-first-time-homebuyer-series-tickets-2007147972617",
    "verified": "Eventbrite event page for this date (Tue Mar 9, 2027, 6 to 8 pm, free), checked Dec 18 2026"
+  },
+  {
+   "title": "From Flood to Restoration",
+   "organizer": "CCI South Alberta Chapter",
+   "date": "2027-03-25",
+   "start": "11:30",
+   "end": "13:00",
+   "venue": "",
+   "address": "",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "See listing",
+   "category": "Workshop",
+   "summary": "Condo education luncheon on water damage and restoration; venue and pricing not yet posted.",
+   "url": "https://www.ccisouthalberta.com/events/2027/03/25/from-flood-to-restoration",
+   "verified": "ccisouthalberta.com upcoming events list and event page (Thu Mar 25, 2027, 11:30 am to 1 pm, details marked coming soon), checked Dec 19 2026; date moved from Jan 28"
   }
  ],
  "recurring": [
