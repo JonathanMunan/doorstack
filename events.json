@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
+  {
+   "title": "Calgary First-Time Home Buyer Club",
+   "organizer": "Robert Lamb (eXp Realty)",
+   "date": "2026-12-23",
+   "start": "18:30",
+   "end": "20:00",
+   "venue": "cSPACE Marda Loop",
+   "address": "1721 29 Avenue SW, Calgary, AB T2T 6T7",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Meetup",
+   "summary": "Free evening session for Calgary first-time buyers to learn about the local market and the buying process with no pressure to buy.",
+   "url": "https://www.eventbrite.ca/e/calgary-first-time-home-buyer-club-tickets-2002840047497",
+   "verified": "Eventbrite event page (Wed Dec 23, 2026, 6:30 to 8 pm, free, in person), checked Dec 23 2026"
+  },
   {
    "title": "Calgary Real Estate, Interior Designer, Construction & Renovation Networking Event",
    "organizer": "Stellar Socials",
@@ -272,6 +288,22 @@
    "summary": "Evening networking night for people working in law, real estate and construction.",
    "url": "https://www.eventbrite.ca/e/calgary-law-real-estate-construction-networking-event-tickets-2003405917028",
    "verified": "Eventbrite listing and API (Fri Jan 29, 2027, 7 to 9 pm, $12.19 to $28.25, on sale), checked Nov 27 2026; date moved from Dec 25"
+  },
+  {
+   "title": "Western Canada Economic Forum 2027",
+   "organizer": "WCEF",
+   "date": "2027-02-02",
+   "start": "08:30",
+   "end": "17:00",
+   "venue": "Calgary Petroleum Club",
+   "address": "319 5 Avenue SW, Calgary, AB T2P 0L5",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "$625",
+   "category": "Conference",
+   "summary": "Full-day business forum on the Western Canadian economy and outlook, with speakers and networking.",
+   "url": "https://www.eventbrite.ca/e/western-canada-economic-forum-2027-tickets-2004911842291",
+   "verified": "Eventbrite event page (Tue Feb 2, 2027, 8:30 am to 5 pm, $625, in person), checked Dec 23 2026"
   },
   {
    "title": "2027 Calgary Emerging Trends Breakfast",
