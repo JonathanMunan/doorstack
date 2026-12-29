@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "events": [
   {
    "title": "Calgary Real Estate, Interior Designer, Construction & Renovation Networking Event",
@@ -351,7 +351,7 @@
    "category": "Meetup",
    "summary": "Monthly investor meetup with a presentation followed by networking; outside agents and mortgage brokers need the organizer's pre-approval.",
    "url": "https://www.eventbrite.ca/e/calgary-real-estate-investor-hub-meetup-tickets-1981503065008",
-   "verified": "Eventbrite event page and API (Wed Feb 10, 2027, 6:30 to 9:30 pm, 1210 20 Ave SE, free, on sale), checked Dec 17 2026; topic not yet posted"
+   "verified": "Eventbrite event page (Wed Feb 10, 2027, 6:30 to 9:30 pm, 1210 20 Ave SE, free, scheduled), checked Dec 29 2026; topic not yet posted"
   },
   {
    "title": "Your First Home Starts Here: First-Time Homebuyer Series",
@@ -418,6 +418,22 @@
    "verified": "crra.ca RTA course page (2027 in-person dates Mar 5 and 12 at Hotel Blackfoot, pricing; times not listed; may be cancelled under 10 participants), checked Dec 16 2026"
   },
   {
+   "title": "Calgary Real Estate Meetup",
+   "organizer": "The Canadian Real Estate Investor Podcast",
+   "date": "2027-03-09",
+   "start": "17:00",
+   "end": "19:00",
+   "venue": "The Canadian Brewhouse (Calgary University District)",
+   "address": "3953 University Avenue NW #220, Calgary, AB T3B 6K3",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Meetup",
+   "summary": "Evening of talks and networking for investors at all levels, with speakers on mortgages, property management and investment strategies.",
+   "url": "https://www.eventbrite.ca/e/calgary-real-estate-meetup-tickets-2001903402968",
+   "verified": "Eventbrite event page for this date (Tue Mar 9, 2027, 5 to 7 pm, free, scheduled), checked Dec 29 2026"
+  },
+  {
    "title": "Your First Home Starts Here: First-Time Homebuyer Series",
    "organizer": "Spire Mortgage Team",
    "date": "2027-03-09",
@@ -432,6 +448,22 @@
    "summary": "Evening seminar for first-time buyers on affordability, down payments, the FHSA, pre-approvals, mortgage rates and the costs of buying, with time for questions.",
    "url": "https://www.eventbrite.ca/e/your-first-home-starts-here-2027-first-time-homebuyer-series-tickets-2007147972617",
    "verified": "Eventbrite event page for this date (Tue Mar 9, 2027, 6 to 8 pm, free), checked Dec 18 2026"
+  },
+  {
+   "title": "Calgary Real Estate Investor Hub Meetup",
+   "organizer": "Calgary Real Estate Investor Hub",
+   "date": "2027-03-10",
+   "start": "18:30",
+   "end": "21:30",
+   "venue": "The Parlour Room",
+   "address": "1210 20 Ave SE, Calgary, AB T2G 1M8",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Meetup",
+   "summary": "Monthly investor meetup with a presentation followed by networking; outside agents and mortgage brokers need the organizer's pre-approval.",
+   "url": "https://www.eventbrite.ca/e/calgary-real-estate-investor-hub-meetup-tickets-1981503066011",
+   "verified": "Eventbrite event page (Wed Mar 10, 2027, 6:30 to 9:30 pm, 1210 20 Ave SE, free, scheduled), checked Dec 29 2026; topic not yet posted"
   },
   {
    "title": "From Flood to Restoration",
