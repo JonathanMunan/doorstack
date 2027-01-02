@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "events": [
   {
    "title": "Getting Ready for the 2027 Year Ahead",
@@ -370,6 +370,22 @@
    "verified": "Eventbrite event page (Tue Feb 23, 2027, 6 to 8 pm, free, on sale), checked Dec 18 2026"
   },
   {
+   "title": "Property Deal Network Calgary",
+   "organizer": "Property Deal Network (PDN)",
+   "date": "2027-02-23",
+   "start": "19:00",
+   "end": "22:00",
+   "venue": "Social Beer Haus",
+   "address": "220 8 Avenue SW, Calgary, AB T2P 1B5",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Networking",
+   "summary": "Monthly networking night for investors, developers, lenders and agents to share deals and find partners, with no presentations; ages 25 and up, venue asks attendees to buy a drink.",
+   "url": "https://www.propertydealnetwork.com/locations/north-america-networking-events/canada-networking-events/calgary-alberta-canada-property-networking-event/",
+   "verified": "PDN organizer Calgary page, Next 6 Events list (Tue Feb 23, 2027, 7 to 10 pm, Social Beer Haus), checked Jan 2 2027"
+  },
+  {
    "title": "When Neighbours Won't Stop: The Legal Toolkit",
    "organizer": "CCI South Alberta Chapter",
    "date": "2027-02-25",
@@ -464,6 +480,22 @@
    "summary": "Monthly investor meetup with a presentation followed by networking; outside agents and mortgage brokers need the organizer's pre-approval.",
    "url": "https://www.eventbrite.ca/e/calgary-real-estate-investor-hub-meetup-tickets-1981503066011",
    "verified": "Eventbrite event page (Wed Mar 10, 2027, 6:30 to 9:30 pm, 1210 20 Ave SE, free, scheduled), checked Dec 29 2026; topic not yet posted"
+  },
+  {
+   "title": "Property Deal Network Calgary",
+   "organizer": "Property Deal Network (PDN)",
+   "date": "2027-03-23",
+   "start": "19:00",
+   "end": "22:00",
+   "venue": "Social Beer Haus",
+   "address": "220 8 Avenue SW, Calgary, AB T2P 1B5",
+   "city": "Calgary",
+   "format": "In person",
+   "cost": "Free",
+   "category": "Networking",
+   "summary": "Monthly networking night for investors, developers, lenders and agents to share deals and find partners, with no presentations; ages 25 and up, venue asks attendees to buy a drink.",
+   "url": "https://www.propertydealnetwork.com/locations/north-america-networking-events/canada-networking-events/calgary-alberta-canada-property-networking-event/",
+   "verified": "PDN organizer Calgary page, Next 6 Events list (Tue Mar 23, 2027, 7 to 10 pm, Social Beer Haus), checked Jan 2 2027"
   },
   {
    "title": "From Flood to Restoration",
